@@ -1,0 +1,9 @@
+.venv/
+.env
+data/outputs/
+daily_report_local.md
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
